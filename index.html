@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section class="signup-section">
+      <div class="signup-left">
+        <div class="signup-overlay">
+          <div class="logo">AMU</div>
+          <h2>Capturing Moments,<br />Creating Memories</h2>
+          <div class="pagination-dots">
+            <span></span>
+            <span></span>
+            <span class="active"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="signup-right">
+        <div class="form-container">
+          <h1>Create an account</h1>
+          <p class="login-text">
+            Already have an account? <a href="#">Log in</a>
+          </p>
+
+          <form>
+            <div class="name-fields">
+              <input type="text" placeholder="First name" required />
+              <input type="text" placeholder="Last name" required />
+            </div>
+
+            <input type="email" placeholder="Email" required />
+            <div class="password-field">
+              <input
+                type="password"
+                placeholder="Enter your password"
+                required
+              />
+              <i class="fa-regular fa-eye"></i>
+            </div>
+
+            <label class="checkbox-container">
+              <input type="checkbox" required />
+              <span>I agree to the <a href="#">Terms & Conditions</a></span>
+            </label>
+
+            <button type="submit" class="create-btn">Create account</button>
+
+            <div class="divider">
+              <span>Or register with</span>
+            </div>
+
+            <div class="social-login">
+              <button class="google">
+                <i class="fa-brands fa-google"></i> Google
+              </button>
+              <button class="apple">
+                <i class="fa-brands fa-apple"></i> Apple
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
